@@ -1,0 +1,6 @@
+{
+  "name": "사내 근로기준법 AI 헬프데스크",
+  "description": "업로드된 근로기준법 PDF 문서만을 근거로 연차, 월차, 퇴직금, 연장근로 수당 등 직원들의 노무·근무 조건 질문에 정확하고 친절하게 답변하는 총무팀 AI 챗봇",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

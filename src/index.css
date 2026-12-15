@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Noto Sans KR", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-navy-950: #09192b;
+  --color-navy-900: #0f2942;
+  --color-navy-800: #163a5c;
+  --color-navy-700: #1e4d78;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Custom subtle scrollbars for chat & sidebar */
+.hr-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.hr-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.hr-scroll::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.hr-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8;
+}
+
+/* Crisp Markdown formatting for AI HR answers */
+.hr-markdown {
+  color: #1e293b;
+  font-size: 0.9375rem;
+  line-height: 1.72;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.hr-markdown > *:first-child {
+  margin-top: 0;
+}
+
+.hr-markdown > *:last-child {
+  margin-bottom: 0;
+}
+
+.hr-markdown h1,
+.hr-markdown h2,
+.hr-markdown h3,
+.hr-markdown h4 {
+  color: #0f2942;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.015em;
+}
+
+.hr-markdown h1 {
+  font-size: 1.15rem;
+}
+
+.hr-markdown h2 {
+  font-size: 1.05rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.hr-markdown h3 {
+  font-size: 0.975rem;
+}
+
+.hr-markdown p {
+  margin-top: 0.55rem;
+  margin-bottom: 0.55rem;
+}
+
+.hr-markdown strong {
+  color: #0f2942;
+  font-weight: 700;
+}
+
+.hr-markdown ul,
+.hr-markdown ol {
+  margin-top: 0.5rem;
+  margin-bottom: 0.75rem;
+  padding-left: 1.35rem;
+}
+
+.hr-markdown ul {
+  list-style-type: disc;
+}
+
+.hr-markdown ol {
+  list-style-type: decimal;
+}
+
+.hr-markdown li {
+  margin-top: 0.3rem;
+  margin-bottom: 0.3rem;
+}
+
+.hr-markdown li > p {
+  margin-top: 0.15rem;
+  margin-bottom: 0.15rem;
+}
+
+.hr-markdown blockquote {
+  margin: 0.85rem 0;
+  padding: 0.75rem 1rem;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  color: #334155;
+  font-size: 0.875rem;
+}
+
+.hr-markdown code {
+  font-family: var(--font-mono);
+  font-size: 0.84em;
+  background-color: #f1f5f9;
+  color: #0f2942;
+  padding: 0.12rem 0.38rem;
+  border-radius: 0.25rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.hr-markdown pre {
+  margin: 0.85rem 0;
+  padding: 0.875rem 1rem;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+}
+
+.hr-markdown pre code {
+  background-color: transparent;
+  padding: 0;
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.hr-markdown table {
+  width: 100%;
+  margin: 0.9rem 0;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  font-variant-numeric: tabular-nums;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.hr-markdown thead {
+  background-color: #f1f5f9;
+}
+
+.hr-markdown th {
+  text-align: left;
+  padding: 0.6rem 0.85rem;
+  font-weight: 600;
+  color: #0f2942;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.hr-markdown td {
+  padding: 0.55rem 0.85rem;
+  color: #334155;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.hr-markdown tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.hr-markdown hr {
+  margin: 1rem 0;
+  border: none;
+  border-top: 1px solid #e2e8f0;
+}
